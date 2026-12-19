@@ -64,4 +64,4 @@ Run `build.cmd`. It uses the C# compiler that comes with Windows, so you don't n
 
 ---
 
-SideTalk is a hobby project and not affiliated with Anthropic, Discord or Valve.
+SideTalk is a hobby project and not affiliated with Anthropic, Discord or Valve. You may use and change it freely under the [MIT License](LICENSE).
